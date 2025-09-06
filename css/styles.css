@@ -1,0 +1,116 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff00;
+    color: rgb(255, 255, 255);
+    background-image: url("../img/fondo-de-pagina.jpeg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.centrado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Bienvenida{
+    text-align: center;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#display{
+    width: 100%;
+    height: 56px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 5px;
+    color: blanchedalmond;
+    background-color: rgba(0, 0, 0, 0.651);
+    border: none;
+    box-sizing: border-box;
+
+}
+
+.btn{
+    background-color: rgb(0, 66, 207);
+    margin: auto;
+    font-size: 20px;
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    color: white;
+}
+
+.btn:active{
+    border-color: rgba(188, 143, 143, 0);
+    box-shadow:inset 0 0 10px rgb(5, 27, 224);
+}
+
+.operator{
+    background-color: rgb(49, 109, 199);
+    border-radius: 10px;
+    border-color: rgba(255, 255, 255, 0);
+    padding: 5px;
+    color: rgb(255, 255, 255);
+    margin: auto;
+    font-size: 20px;
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+}
+
+.operator:hover{
+    background-color: rgba(0, 66, 207, 0);
+    
+}
+
+#calculadora{
+    width: 100%;
+    max-width: 360px;
+    min-width: 220px;
+    background-color: rgba(0, 0, 0, 0.651);
+    border-radius:10px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19);
+
+}
+
+#delete{
+    background-color: rgb(207, 0, 0);
+}
+
+#delete:hover{
+    background-color: rgba(207, 0, 0, 0);
+}
+
+@media (max-width: 500px) {
+    #calculadora {
+        padding: 10px;
+        max-width: 98vw;
+    }
+    .btn, .operator {
+        width: 20vw;
+        min-width: 35px;
+        height: 45px;
+        font-size: 1.1rem;
+        margin: 3px;
+    }
+    #display {
+        font-size: 1.2rem;
+        padding: 10px;
+        height: 40px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+}
